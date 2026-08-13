@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1786625104313" clover="3.2.0">
+  <project timestamp="1786625104313" name="All files">
+    <metrics statements="17" coveredstatements="17" conditionals="18" coveredconditionals="18" methods="7" coveredmethods="7" elements="42" coveredelements="42" complexity="0" loc="17" ncloc="17" packages="1" files="1" classes="1"/>
+    <file name="validation.ts" path="C:\Users\DELL\Desktop\SWE302\student-management-system\src\validation.ts">
+      <metrics statements="17" coveredstatements="17" conditionals="18" coveredconditionals="18" methods="7" coveredmethods="7"/>
+      <line num="3" count="5" type="stmt"/>
+      <line num="8" count="9" type="cond" truecount="4" falsecount="0"/>
+      <line num="9" count="3" type="stmt"/>
+      <line num="11" count="6" type="stmt"/>
+      <line num="12" count="6" type="stmt"/>
+      <line num="13" count="6" type="stmt"/>
+      <line num="14" count="6" type="cond" truecount="3" falsecount="0"/>
+      <line num="19" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="20" count="4" type="stmt"/>
+      <line num="21" count="4" type="stmt"/>
+      <line num="26" count="7" type="stmt"/>
+      <line num="35" count="3" type="cond" truecount="3" falsecount="0"/>
+      <line num="44" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="45" count="3" type="cond" truecount="2" falsecount="0"/>
+      <line num="46" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="47" count="1" type="stmt"/>
+      <line num="55" count="2" type="stmt"/>
+    </file>
+  </project>
+</coverage>

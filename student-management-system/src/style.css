@@ -1,0 +1,232 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+
+/* Header */
+
+header {
+    background: #163b65;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+
+/* Navigation */
+
+nav {
+    background: white;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav button {
+    border: none;
+    padding: 11px 20px;
+    background: #163b65;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: #245886;
+}
+
+
+/* Main */
+
+main {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+
+/* Sections */
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+
+/* Card */
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    color: #163b65;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+
+/* Forms */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+small {
+    color: #777;
+    margin-top: 5px;
+}
+
+
+/* Buttons */
+
+.primary {
+    margin-top: 20px;
+    padding: 13px;
+    background: #163b65;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.primary:hover {
+    background: #245886;
+}
+
+.secondary {
+    margin-top: 20px;
+    padding: 12px;
+    background: #555;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+/* Registration */
+
+.requirements {
+    margin-top: 20px;
+}
+
+.requirements label {
+    font-weight: normal;
+    display: block;
+}
+
+.requirements input {
+    width: auto;
+    margin-right: 8px;
+}
+
+
+/* Messages */
+
+.message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: #c62828;
+}
+
+.error-text {
+    color: #c62828;
+    margin-top: 20px;
+}
+
+
+/* Results */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 13px;
+    text-align: left;
+}
+
+th {
+    background: #163b65;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f7f7f7;
+}
+
+
+/* Modules */
+
+ul {
+    margin-top: 10px;
+    padding-left: 25px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+
+/* Footer */
+
+footer {
+    margin-top: 40px;
+    background: #163b65;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
